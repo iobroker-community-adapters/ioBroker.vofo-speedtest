@@ -23,7 +23,7 @@
     "node": ">=22.19.0"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "ping": "^1.0.0",
     "node-schedule": "^2.1.1"
   },
